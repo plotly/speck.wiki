@@ -4,11 +4,11 @@ The component appears to contain all the functions determining how the molecule 
 
 #### input
 
-none
+_nothing_
 
 #### output
 
-Deep object containing the default view settings. These settings are as follows:
+Returns deep object containing the default view settings. These settings are as follows:
 
 ```
 {
@@ -39,3 +39,24 @@ Deep object containing the default view settings. These settings are as follows:
 }
 ```
 
+### rotate (function)
+
+#### input
+
+##### v
+
+view object as given by the **new** function
+
+##### dx
+
+diff in mouse x position
+
+##### dy
+
+diff in mouse y position
+
+#### output
+
+returns _nothing_
+
+mutates the first parameter v provided with the updated view
