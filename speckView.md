@@ -1,5 +1,7 @@
 The component appears to contain all the functions determining how the molecule is rendered.
 
+## Public Functions
+
 ### new (function)
 
 #### input
@@ -60,3 +62,39 @@ diff in mouse y position
 returns _nothing_
 
 mutates the first parameter v provided with the updated view
+
+passes the returned updated view through _resolve_ first
+
+## Private Functions
+
+### resolve
+
+Purpose is to restrict the values of certain properties in the object passed in
+
+#### input
+
+##### v
+
+view object as given by the **new**
+
+returns _nothing_
+
+#### output
+
+mutates the first parameter v provided with the updated object
+
+note that the following properties will always be present in the updated object. if the properties are not present they would be added and given a value of _NaN_
+
+```
+ao: NaN
+atomScale: NaN
+atomShade: NaN
+bondScale: NaN
+bondShade: NaN
+brightness: NaN
+dofPosition: NaN
+dofStrength: NaN
+outline: NaN
+relativeAtomScale: NaN
+zoom: NaN
+```
